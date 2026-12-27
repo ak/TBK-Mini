@@ -1,74 +1,50 @@
-# TBK Mini
+# TBK Mini, enclosed
 
-A Dactyl Manuform Mini. Silent and compact, with per-key RGB.
+A fully enclosed remix of the [TBK Mini](https://github.com/Bastardkb/TBK-Mini) split keyboard case, adapted for SU120 per-switch PCBs.
 
-![](pics/4.png)
-![](pics/5.JPG)
+![](pics/6.jpg)
 
-# Sourcing the components
+# What's different from the original
 
-## Electronic components
+- Side walls, thumb cluster and the gaps between key columns are closed, with smooth surfaces inside and out
+- Each switch sits on its own [SU120](#switch-pcbs) PCB instead of the flexible plate and thumb cluster PCBs
+- Four pilot holes per key hold each PCB with M1.4 screws
+- 2.5 mm hole in the side wall to reach the reset button
+- Case is 1 mm taller at the bottom
 
-You will need to order the parts from a shop, and order some PCBs directly from the manufacturer.
+This version has no per-key RGB.
 
-Parts list:
+# Switch PCBs
 
-| Part name                         | Amount | Link                                                                                       |
-| --------------------------------- | ------ | ------------------------------------------------------------------------------------------ |
-| Flexible PCB for the plate        | 2      | https://github.com/Bastardkb/TBK-Mini-PCB-plate                                            |
-| Flexible PCB for the thumbs       | 2      | https://github.com/Bastardkb/TBK-Mini-PCB-thumb-cluster                                    |
-| Elite-C                           | 2      |                                                                                            |
-| Elite-C adapter PCB V1.4          | 2      | https://github.com/Bastardkb/Elite-C-holder                                                |
-| SOD123 Diodes                     | 42     |                                                                                            |
-| Ribbon cables Flexstrip           | 34     | Farnell, Aliexpress                                                                        |
-| M4 8mm Torx Screw                 | 14     | Conrad                                                                                     |
-| M4 screw insert, M4 X D6.0 X L5.0 | 14     | https://fr.aliexpress.com/item/4000232925592.html?spm=a2g0s.12269583.0.0.6aef4f282LZO4v    |
-| Audio jack, SMD                   | 2      |                                                                                            |
-| Button, 4x4x1.5                   | 2      | https://www.aliexpress.com/item/1005001304569553.html?spm=a2g0s.9042311.0.0.27424c4dDwgcp7 |
+The PCBs come from the [su120-keyboard](https://github.com/e3w2q/su120-keyboard) project by e3w2q. This build uses the stripped-down version by kissetfall, made to be easier to use in Dactyl Manuform builds.
 
-If you want RGB, you will also need:
+To order them, send the [gerber files](https://github.com/kissetfall/su120-keyboard/releases/tag/gerber) to a PCB manufacturer.
 
-| Part name               | Amount | Format                                |
-| ----------------------- | ------ | ------------------------------------- |
-| SK6812 Mini-E LEDs      | 42     |                                       |
-| Capacitor, 1uF          | 4      | 1206                                  |
-| Resistor, 330Ohms       | 4      | 1206                                  |
-| Wires                   |        | 28 AWG recommended, Black, Red, Color |
-| Ribbon cables Flexstrip | 6      |                                       |
+File any break-off tabs flush with the PCB edges, because the PCBs have little room to spare.
 
-## Print the case
+# Print the case
 
-The STL files are included in this Github repository.
-
-Please find detailed instructions on how to print the case on the online instructions linked below.
-
-There are optional tents, use the same ones as for the [Charybdis Mini 3x6](https://github.com/bastardkb/charybdis).
-
-
-## Get a kit from BastardKB
-
-You can also get a full Kit, including case and all PCBs and electronics required on the shop:
-https://bastardkb.com/
-
-
-If you want to print the case yourself, you can also get just the electronics Kit.
+- Case: [case_filled_v1.stl](files/case_filled_v1.stl). Print it once as is and once mirrored for the other half.
+- Bottom plate: the original [plate_flush_v1_v2.stl](files/plate_flush_v1_v2.stl) fits. Mirror it for the other half too.
 
 # Build guide
 
-You can find detailed instruction on the online documentation linked below. For the TBK Mini, please follow the Skeletyl guide.
+1. Solder the diodes and hotswap sockets to the PCBs.
+2. Put each PCB in from the open bottom and fix it with at least two M1.4x5mm screws.
+3. Wire the rows and columns underneath.
+4. Connect the controller, audio jack and reset button.
 
-# Finding help
+For general steps such as the screw inserts and firmware, see the [Bastard Keyboards docs](https://docs.bastardkb.com). The TBK Mini follows the Skeletyl guide there.
 
-- Discord: https://bastardkb.com/discord
-- Website: https://bastardkb.com/
-- Docs: https://docs.bastardkb.com
+# Credits
 
+- Original TBK Mini by [Bastard Keyboards](https://bastardkb.com/): https://github.com/Bastardkb/TBK-Mini
+- Inspired by the [Cygnus](https://github.com/juhakaup/keyboards) keyboard by juhakaup
+- Original SU120 PCB by [e3w2q](https://github.com/e3w2q/su120-keyboard)
+- Stripped-down SU120 PCB used in this build by [kissetfall](https://github.com/kissetfall/su120-keyboard)
 
-# Forks
-
-- [With loligagger holder for nice!nanos](https://github.com/nathanielks/TBK-Mini) - reset switch and power switch
-
+This is an unofficial remix. Please report problems with it here, not to Bastard Keyboards.
 
 # License
 
-This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+Like the original, this work is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/). The case has been changed from the original as described above.
