@@ -26,13 +26,14 @@ File any break-off tabs flush with the PCB edges, because the PCBs have little r
 
 - Case: [case_filled_v1.stl](files/case_filled_v1.stl). Print it once as is and once mirrored for the other half.
 - Bottom plate: the original [plate_flush_v1_v2.stl](files/plate_flush_v1_v2.stl) fits. Mirror it for the other half too.
+- Controller adapter: [pro_micro_v1.stl](files/adapters/pro_micro_v1.stl) holds a Pro Micro size controller and the audio jack, with openings for the USB port and jack. It is held by two of the case screws. Mirror it for the other half too.
 
 # Build guide
 
 1. Solder the diodes and hotswap sockets to the PCBs.
 2. Put each PCB in from the open bottom and fix it with at least two M1.4x5mm screws.
 3. Wire the rows and columns underneath.
-4. Connect the controller, audio jack and reset button.
+4. Fit the controller and audio jack in the adapter, then connect them and the reset button.
 
 For general steps such as the screw inserts and firmware, see the [Bastard Keyboards docs](https://docs.bastardkb.com). The TBK Mini follows the Skeletyl guide there.
 
